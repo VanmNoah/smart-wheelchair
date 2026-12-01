@@ -4,6 +4,16 @@
 
 An educational Electricity–Electronics project at Don Bosco Helchteren exploring accessible wheelchair telemetry and maintenance information.
 
+## Original prototype, 2024
+
+![Electric wheelchair with the historical prototype installed](assets/wheelchair-prototype.webp)
+
+| Main and interconnect PCBs | Assembled prototype electronics |
+| --- | --- |
+| ![Original custom circuit boards](assets/main-and-interconnect-pcbs.webp) | ![Arduino Nano, modules and wiring on the assembled board](assets/assembled-pcb.webp) |
+
+*Photographs from the original secondary-school project. They show physical integration, not evidence of certified safety or calibrated sensor performance.*
+
 ## Engineering scope
 
 | Subsystem | Technology |
