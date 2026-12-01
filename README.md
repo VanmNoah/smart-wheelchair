@@ -1,28 +1,26 @@
-# Smart Wheelchair Information System
+# Future Care Mobility
 
-A historical school project in electricity and electronics: a touchscreen information interface for an electric wheelchair using an Arduino Nano and a custom printed circuit board.
+**Embedded wheelchair monitoring — secondary-school capstone (2023–2024)**
 
-**Status:** completed school project according to the developer's account; original documentation and source files are being located. This repository does not yet contain original firmware, schematics, or test evidence.
+An educational Electricity–Electronics project at Don Bosco Helchteren exploring accessible wheelchair telemetry and maintenance information.
 
-## Reported project features
+## Engineering scope
 
-- Arduino Nano microcontroller.
-- Configurable touchscreen information interface.
-- Battery voltage monitoring.
-- Maintenance reminders and emergency notifications.
-- Personally designed, assembled and tested PCB.
+| Subsystem | Technology |
+|---|---|
+| Processing | Arduino Nano, Arduino C++ |
+| Interface | Nextion capacitive HMI, 480 × 272, UART 9600 baud |
+| Storage | SPI SD card, CSV logging |
+| Electronics | Custom main and interconnect PCBs, buck converters, voltage dividers |
+| Extended firmware | GPS, Hall sensing, current sensing, three rear ultrasonic channels |
+| Mechanical design | Autodesk Inventor mounts and enclosures |
 
-The original screen software and PCB design tool have not yet been identified.
+## Evidence and provenance
 
-## Documentation plan
+The recovered printed 2024 report includes two firmware listings, HMI screenshots, PCB illustrations and CAD renders. Prototype photographs also survive. The last-used firmware focuses on voltage monitoring, maintenance messages and logging; the extended listing explores additional sensors. Full hardware validation is not established.
 
-- [ ] Recover the original school project report.
-- [ ] Collect original board and enclosure photographs.
-- [ ] Identify the touchscreen, components and design tools.
-- [ ] Recover original schematics and firmware, if available.
-- [ ] Describe signal flow, limitations and verified tests.
-- [ ] Review publication rights and remove private information.
+The 2026 case study is an AI-assisted reconstruction and engineering review, not the original school deliverable. See [engineering review](docs/engineering-review.md).
 
-## Important distinction
+## Safety
 
-The interactive demonstration in the engineering portfolio is a conceptual simulation, not the original firmware. This information system is not presented as a medically certified device or a safety-critical wheelchair controller. No replacement hardware or operational safety claims are made here.
+Educational monitoring prototype only. Not a certified medical device or validated wheelchair controller. No clinical or production-readiness claims.
