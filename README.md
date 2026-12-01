@@ -24,3 +24,13 @@ The 2026 case study is a modernized reconstruction and engineering review, not t
 ## Safety
 
 Educational monitoring prototype only. Not a certified medical device or validated wheelchair controller. No clinical or production-readiness claims.
+
+## Run the modernized simulation
+
+Serve the repository using any local static HTTP server (for example `python -m http.server 8000`) and open `/simulation/`. All inputs are synthetic; no hardware is connected.
+
+```bash
+node --test tests/model.test.mjs
+```
+
+[System architecture](docs/architecture.md) · [Simulation logic](simulation/model.mjs) · [Tests](tests/model.test.mjs)
