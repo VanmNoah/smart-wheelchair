@@ -19,7 +19,7 @@ An educational Electricity–Electronics project at Don Bosco Helchteren explori
 
 The recovered printed 2024 report includes two firmware listings, HMI screenshots, PCB illustrations and CAD renders. Prototype photographs also survive. The last-used firmware focuses on voltage monitoring, maintenance messages and logging; the extended listing explores additional sensors. Full hardware validation is not established.
 
-The 2026 case study is an AI-assisted reconstruction and engineering review, not the original school deliverable. See [engineering review](docs/engineering-review.md).
+The 2026 case study is a modernized reconstruction and engineering review, not the original school deliverable. See [engineering review](docs/engineering-review.md).
 
 ## Safety
 
