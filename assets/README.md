@@ -1,6 +1,6 @@
 # Historical photographs
 
-Selected 2024 prototype photographs are intended for this folder. Use only optimized copies without location metadata or recognizable bystanders.
+This folder contains selected 2024 prototype photographs. Use only optimized copies without location metadata or recognizable bystanders.
 
 | Filename | Caption |
 | --- | --- |
